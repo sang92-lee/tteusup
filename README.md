@@ -1,10 +1,10 @@
-<p align="center"><a href="https://sang92-lee.github.io/tteusup/"><img src="img/og.jpg" alt="뜨숲" width="720"></a></p>
+<p align="center"><a href="https://bigtwo.dltkdrndl92.workers.dev/tteusup/"><img src="img/og.jpg" alt="뜨숲" width="720"></a></p>
 
 # 뜨숲
 
 꼬물이랑 같이 뜨는 뜨개 기록 앱이에요. 한 단 뜨고 화면을 톡 누르면, 앱 속 목도리도 한 단 길어져요.
 
-**[소개 페이지](https://sang92-lee.github.io/tteusup/)** 또는 **[바로 써보기](https://bigtwo.dltkdrndl92.workers.dev/tteu/?install)**
+**[소개 페이지](https://bigtwo.dltkdrndl92.workers.dev/tteusup/)** 또는 **[바로 써보기](https://bigtwo.dltkdrndl92.workers.dev/tteu/?install)**
 
 <p><img src="img/home.jpg" width="24%" alt="첫 화면"> <img src="img/yarn.jpg" width="24%" alt="실 바구니"> <img src="img/ham.jpg" width="24%" alt="함께 뜨기"> <img src="img/town.jpg" width="24%" alt="뜨숲 마을"></p>
 
